@@ -8,7 +8,7 @@ permissions:
   actions: read
 engine:
   id: copilot
-  copilot-sdk: true
+  model-catalog: false
 model-routing: false
 strict: true
 network:
