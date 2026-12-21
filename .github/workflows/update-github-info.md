@@ -9,6 +9,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
+model-routing: false
 strict: true
 network:
   allowed:
