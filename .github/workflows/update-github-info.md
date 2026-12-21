@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -32,11 +33,12 @@ Before making changes:
 1. Read `notes/mona-notes.md` and follow its editorial guidance.
 2. Fetch and review `https://github.blog/latest/`.
 3. Fetch and review `https://github.blog/changelog/`.
-4. Compare the official updates with the existing `site/content/github-info.md`.
+4. Fetch and review `https://awesome-copilot.github.com/workflows/`.
+5. Compare the official updates with the existing `site/content/github-info.md`.
 
 Update only `site/content/github-info.md`. Keep summaries short and practical,
 prefer developer-focused guidance, and mention the source whenever a change
-comes from the GitHub Blog or GitHub Changelog.
+comes from the GitHub Blog, GitHub Changelog, or Awesome Copilot workflows.
 
 Open a pull request for Mona to review. Do not write changes directly to the
 main branch. If there are no meaningful updates to publish, do not create a
